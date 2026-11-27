@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mini-httpx"
+version = "0.1.0"
+description = "A lightweight HTTP client inspired by HTTPX."
+requires-python = ">=3.10"
+
+dependencies = [
+    "httpcore>=1.0,<2.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["mini_httpx"]
