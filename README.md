@@ -12,7 +12,7 @@ A lightweight Python HTTP client inspired by HTTPX, built from scratch to learn 
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/l4k3q/mini-httpx.git
 cd mini-httpx
 pip install .
 ```
